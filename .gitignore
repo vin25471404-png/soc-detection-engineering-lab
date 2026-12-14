@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+reports/
+lab-input/
+*.pcap
+*.pcapng
+*.evtx
+*.log
+*.log.gz
+.env
