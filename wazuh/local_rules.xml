@@ -1,0 +1,8 @@
+<group name="local,windows,windows_security,soc_lab,">
+  <rule id="100473" level="12">
+    <if_sid>60154</if_sid>
+    <field name="win.system.eventID" type="pcre2">^4732$</field>
+    <field name="win.eventdata.targetSid" type="pcre2">^S-1-5-32-544$</field>
+    <description>SOC lab: member added to the built-in local Administrators group</description>
+  </rule>
+</group>

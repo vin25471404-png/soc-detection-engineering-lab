@@ -1,0 +1,12 @@
+{
+  "case-a": [{"type": "case-a", "status": "review", "reasons": ["approval_not_found"], "evidence": ["4624", "4732"]}],
+  "case-a-approved": [{"type": "case-a", "status": "approved", "reasons": ["approval_matched"], "evidence": ["4624", "4732"]}],
+  "case-a-mismatch": [{"type": "case-a", "status": "incomplete", "reasons": ["approval_not_found", "logon_evidence_missing"], "evidence": ["4732"]}],
+  "case-a-boundary": [
+    {"type": "case-a", "status": "review", "reasons": ["approval_not_found"], "evidence": ["4624", "4732"]},
+    {"type": "case-a", "status": "incomplete", "reasons": ["approval_not_found", "logon_evidence_missing"], "evidence": ["4732"]}
+  ],
+  "case-b": [{"type": "case-b", "status": "review", "reasons": ["unexpected_process"], "evidence": ["1", "dns", "22", "3", "conn"]}],
+  "case-c": [{"type": "case-a", "status": "review", "reasons": ["approval_not_found"], "evidence": ["4624", "4732"]}],
+  "case-c-missing": [{"type": "case-a", "status": "incomplete", "reasons": ["approval_not_found", "logon_evidence_missing"], "evidence": ["4732"]}]
+}

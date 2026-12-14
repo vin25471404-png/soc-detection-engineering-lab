@@ -1,0 +1,93 @@
+[
+  {
+    "id": "A1",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L2",
+    "review": true,
+    "description": "unapproved with matching session"
+  },
+  {
+    "id": "A2",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L4",
+    "review": false,
+    "description": "approved maintenance"
+  },
+  {
+    "id": "A3",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L5",
+    "review": true,
+    "description": "unapproved, login removed from capture"
+  },
+  {
+    "id": "A4",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L7",
+    "review": true,
+    "description": "unapproved, matching login beyond the configured 10-minute window"
+  },
+  {
+    "id": "A5",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L9",
+    "review": false,
+    "description": "approved, login and approval at inclusive boundaries"
+  },
+  {
+    "id": "A6",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L11",
+    "review": false,
+    "description": "ordinary Users group"
+  },
+  {
+    "id": "A7",
+    "case_type": "case-a",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L13",
+    "review": true,
+    "description": "approval belongs to a different actor"
+  },
+  {
+    "id": "B1",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L16",
+    "review": true,
+    "description": "unexpected process with corroborating Zeek flow"
+  },
+  {
+    "id": "B2",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L18",
+    "review": false,
+    "description": "expected browser to same destination and port"
+  },
+  {
+    "id": "B3",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L20",
+    "review": false,
+    "description": "expected browser to similar destination"
+  },
+  {
+    "id": "B4",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L22",
+    "review": true,
+    "description": "unexpected process, Zeek conn removed"
+  },
+  {
+    "id": "B5",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/conn.jsonl#L4",
+    "review": true,
+    "description": "ground-truth unexpected process, endpoint logs removed"
+  },
+  {
+    "id": "B6",
+    "case_type": "case-b",
+    "raw_ref": "fixtures/evaluation/windows.jsonl#L24",
+    "review": true,
+    "description": "unexpected process on the alternate monitored port"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "custom_rule_id": "100473",
+  "reference_ruleset_version": "4.14.11",
+  "cases": [
+    {"line": 1, "description": "4732 to built-in Administrators", "matches_custom_rule": true},
+    {"line": 2, "description": "4732 to ordinary Users group", "matches_custom_rule": false},
+    {"line": 3, "description": "4624 successful logon", "matches_custom_rule": false}
+  ]
+}

@@ -1,0 +1,1 @@
+{"ts":1736932314.9,"uid":"Dsynthetic11","id.orig_h":"192.0.2.21","id.orig_p":53999,"id.resp_h":"192.0.2.53","id.resp_p":53,"proto":"udp","trans_id":11,"query":"service.example.test","qtype_name":"A","rcode_name":"NOERROR","answers":["198.51.100.18"]}

@@ -1,0 +1,26 @@
+{
+  "admin_group_sids": [
+    "S-1-5-32-544"
+  ],
+  "logon_window_seconds": 600,
+  "case_b": {
+    "flow_window_seconds": 3,
+    "dns_window_seconds": 60,
+    "client_networks": [
+      "192.0.2.0/24"
+    ],
+    "destination_networks": [
+      "198.51.100.0/24"
+    ],
+    "destination_ports": [
+      443,
+      8443
+    ],
+    "protocols": [
+      "tcp"
+    ],
+    "expected_images": [
+      "C:\\Program Files\\Example Browser\\example-browser.exe"
+    ]
+  }
+}

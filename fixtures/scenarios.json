@@ -1,0 +1,94 @@
+{
+  "case-a": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-a.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "case-a-approved": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-a.jsonl"
+      ]
+    ],
+    "approvals": "development/approved_changes.json"
+  },
+  "case-a-mismatch": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-a-mismatch.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "case-a-boundary": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-a-boundary.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "case-b": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-b-sysmon.jsonl"
+      ],
+      [
+        "zeek-conn",
+        "development/case-b-conn.jsonl"
+      ],
+      [
+        "zeek-dns",
+        "development/case-b-dns.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "case-c": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-c-anchor.jsonl"
+      ],
+      [
+        "wazuh",
+        "development/case-c-late.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "case-c-missing": {
+    "inputs": [
+      [
+        "wazuh",
+        "development/case-c-anchor.jsonl"
+      ]
+    ],
+    "approvals": "empty_approvals.json"
+  },
+  "evaluation": {
+    "inputs": [
+      [
+        "wazuh",
+        "evaluation/windows.jsonl"
+      ],
+      [
+        "zeek-conn",
+        "evaluation/conn.jsonl"
+      ],
+      [
+        "zeek-dns",
+        "evaluation/dns.jsonl"
+      ]
+    ],
+    "approvals": "evaluation/approved_changes.json"
+  }
+}
